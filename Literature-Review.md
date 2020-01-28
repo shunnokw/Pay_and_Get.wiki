@@ -18,3 +18,12 @@ PayMe is the application that has already been existing in the market which has 
 Ofo is a sharing-bike company in Hong Kong. The application design by them can be used to unlock the bike automatically (Ofo Inc., 2017). And the application used location services provided by your phone to limit the range you can unlock the bike. This method can be used as a reference for my system. One of the problems of my project is to address how to limit all transactions in short range. The method Ofo uses can become my solution. Location service can be used to check the location of the shop and the customers. Only customers in the shop can process the transaction. This can ensure the security of my system, preventing hackers to process unauthorized transaction outside the shop.
 
 ## Comparison
+|            | Security                        | Compatibility                                                            | Speed                                                |
+|------------|---------------------------------|--------------------------------------------------------------------------|------------------------------------------------------|
+| Apple Pay  | High (NFC)                      | Low (Only Apple,Devices)                                                | ,Fast (NFC)                                          |
+| Google Pay | High (NFC)                      | High (mobile and,also web)                                              | ,Fast (NFC)                                          |
+| Ali Pay    | Low (only password protection)  | Normal (only mobile)                                                    | ,Slow (Need to scan,QR code and enter password)      |
+| WeChat Pay | Normal (QR code)               | Normal (only,mobile)                                                    | ,Normal (Need to scan QR code)                       |
+| PayPal     | Low(only password,protection)  | Low (only web)                                                          | ,Normal (Need,to enter password)                     |
+| PayMe      | Low (only,password protection) | Normal (both iOS and Android)                                           | Normal (Need to scan QR code or enter mobile phone) |
+| My system  | Normal                         | Normal (Only,Apple devices now but can extend to Android in the future) | Normal (Need,to scan QR code)                       |
