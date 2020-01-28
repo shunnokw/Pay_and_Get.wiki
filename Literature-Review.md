@@ -20,10 +20,10 @@ Ofo is a sharing-bike company in Hong Kong. The application design by them can b
 ## Comparison
 |            | Security                        | Compatibility                                                            | Speed                                                |
 |------------|---------------------------------|--------------------------------------------------------------------------|------------------------------------------------------|
-| Apple Pay  | High (NFC)                      | Low (Only Apple,Devices)                                                | ,Fast (NFC)                                          |
-| Google Pay | High (NFC)                      | High (mobile and,also web)                                              | ,Fast (NFC)                                          |
-| Ali Pay    | Low (only password protection)  | Normal (only mobile)                                                    | ,Slow (Need to scan,QR code and enter password)      |
-| WeChat Pay | Normal (QR code)               | Normal (only,mobile)                                                    | ,Normal (Need to scan QR code)                       |
-| PayPal     | Low(only password,protection)  | Low (only web)                                                          | ,Normal (Need,to enter password)                     |
-| PayMe      | Low (only,password protection) | Normal (both iOS and Android)                                           | Normal (Need to scan QR code or enter mobile phone) |
-| My system  | Normal                         | Normal (Only,Apple devices now but can extend to Android in the future) | Normal (Need,to scan QR code)                       |
+| Apple Pay  | High (NFC)                      | Low (Only Apple Devices)                                                | Fast (NFC)                                          |
+| Google Pay | High (NFC)                      | High (mobile and also web)                                              | Fast (NFC)                                          |
+| Ali Pay    | Low (only password protection)  | Normal (only mobile)                                                    | Slow (Need to scan QR code and enter password)      |
+| WeChat Pay | Normal (QR code)               | Normal (only mobile)                                                    | Normal (Need to scan QR code)                       |
+| PayPal     | Low(only password,protection)  | Low (only web)                                                          | Normal (Need,to enter password)                     |
+| PayMe      | Low (only password protection) | Normal (both iOS and Android)                                           | Normal (Need to scan QR code or enter mobile phone) |
+| My system  | Normal                         | Normal (Only Apple devices now but can extend to Android in the future) | Normal (Need to scan QR code)                       |
