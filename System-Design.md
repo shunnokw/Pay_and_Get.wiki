@@ -53,8 +53,8 @@ Also, it is easy to manage as I do not host the server myself. Google will ensur
 iOS is being chose as my initial implementation choices, below are the reasons:
 1. Experience on developing iOS
 1. Secured System 
-* All application on App store will be verified before publish.
-* OS not open sources, Apple will keep on update the security.
+   * All application on App store will be verified before publish.
+   * OS not open sources, Apple will keep on update the security.
 1. Easy to test (limited type devices, easy to manage UI and UX)
 1. Biometric authentication API provided
 1. Platform with more developer, more API and library can found
