@@ -1,31 +1,31 @@
-Welcome to the Pay and Get wiki
+# Welcome to the Pay and Get wiki
 
-Content:
+## Content
 
-Abstract
+### Abstract
 
 https://github.com/shunnokw/Pay_and_Get/wiki/Abstract
 
-Introduction
+### Introduction
 
 https://github.com/shunnokw/Pay_and_Get/wiki/Introduction
 
-Literature Review
+### Literature Review
 
 https://github.com/shunnokw/Pay_and_Get/wiki/Literature-Review
 
-System Design
+### System Design
 
 https://github.com/shunnokw/Pay_and_Get/wiki/System-Design
 
-Implementation and Methodology
+### Implementation and Methodology
 
 https://github.com/shunnokw/Pay_and_Get/wiki/Implementation-and-Methodology
 
-Testing
+### Testing
 
 https://github.com/shunnokw/Pay_and_Get/wiki/Testing
 
-References
+### References
 
 https://github.com/shunnokw/Pay_and_Get/wiki/References
