@@ -31,3 +31,6 @@ To limit the transaction in short range, the application used the location servi
 To ensure the data is not being modify by anyone, the system will sign the data with the code generator private key. And along with the data, the QR code will contain data, a sign and a public key. If the QR code is modified and scanned by another device, the system will reject the transaction.
 
 ![](https://file.shunnokw.com/Picture3.png)
+
+## Firebase Authentication
+For login system, I used the Firebase Authentication. It provide web UI to manage user information. Also, the implementation is easy, it provide easy API to create login and signup. It also provide method to monitor user session so user do not need to login every time.
