@@ -40,3 +40,7 @@ For login system, I used the Firebase Authentication. It provide web UI to manag
 ## Database
 The database used in this project is the Firebase database. The data will be store in JSON format.
 Since it will be easy to implement in XCode and Swift. And it also provided web management. It will be a good choice for small scale, small amount of data application. The picture on the left is the real time database web monitor page and the follow tables are the schema of my database design. My database contain 2 table. One for record all transaction and one for record all user data.
+
+![](https://file.shunnokw.com/Picture5.png)
+![](https://file.shunnokw.com/Picture6.png)
+![](https://file.shunnokw.com/Picture7.png)
