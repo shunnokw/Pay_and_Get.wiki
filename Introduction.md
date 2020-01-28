@@ -12,7 +12,7 @@ The largest technical problem I need to solve is the security issue and connecti
 
 To encounter the problem, A physical channel – a location limited channel and QR code are used. User need to turn on the location service on their mobile device. The application will check whether they are in the limited distance or not. After confirming they are nearby, the receiver’s (shop) device will show a QR code and payer (customers) can use the camera in the application to scan the QR code to initial the payment. The QR code will refresh every 60 seconds to make sure payment are process within time limit. Also, RSA encryption are used to make sure the data are not being adjust by any other people.
 
-Objective:
+### Objective:
 1. Simple and fast user interface
 1. Support both tablet and phone on iOS platform
 1. A QR code scan and generation system to process the payment
