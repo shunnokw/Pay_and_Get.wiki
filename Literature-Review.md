@@ -27,3 +27,5 @@ Ofo is a sharing-bike company in Hong Kong. The application design by them can b
 | PayPal     | Low(only password,protection)  | Low (only web)                                                          | Normal (Need,to enter password)                     |
 | PayMe      | Low (only password protection) | Normal (both iOS and Android)                                           | Normal (Need to scan QR code or enter mobile phone) |
 | **My system**  | **Normal**                         | **Normal (Only Apple devices now but can extend to Android in the future)** | **Normal (Need to scan QR code)**                      |
+
+My system have a relatively high security to some system since we have location QR code and location limitation. For compatibility, our system support on iOS devices (Android in the future). For speed, since we are using QR code, we will not have a high speed comparing to NFC. However, we have biometric authentication to make our speed faster. 
