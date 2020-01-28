@@ -49,5 +49,5 @@ User can use the in-app camera to scan the QR code and process payment. The scan
 
 After scanning the code, the user id of who you are going to pay will be shown. (Since in development stage, back end user id is used. Will replace it by meaningful id in the future). The total amount is also shown in middle. User can select Pay or Cancel
 
-### Biometric Authentication System
+## Biometric Authentication System
 After scanning the QR code. User need to enter their password to process their payment. However, this will slow down the payment speed. To solve this problem, biometric authentication is used as an alternative of password. The API from Swift (LocalAuthentication) will be used to enable Touch ID or Face ID of iPhone or iPad. User can choose to pay with passcode or biometric authentication.
