@@ -62,3 +62,8 @@ iOS is being chose as my initial implementation choices, below are the reasons:
 The user interface will design inside XCode storyboard. Also, all coding be will done on XCode.
 
 Biometric authentication is used as an alternative of password. The API from Swift will be used to enable Touch ID or Face ID of iPhone or iPad. The API will return whether the identification succeed or not. If succeed, the user can process the payment. If not, user can either enter their password or cancel the transaction.
+
+## Use Case Diagram
+![](https://file.shunnokw.com/Picture8.png)
+
+Above is the use case diagram of my project. We can see that what and how class “payer” can access and what “payee” can access.
