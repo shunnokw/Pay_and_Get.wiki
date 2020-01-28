@@ -8,5 +8,5 @@ Google Pay is the updated version of android pay. It is almost same as Apple Pay
 # Ali Pay and WeChat Pay
 WeChat Pay will update the QR Code every 60 seconds. They can only process the transaction by that unique QR code. This ensure a secure physical channel to process the payment. On the other side, Ali Pay have no such physical channel protection, it provides similar function as Payme mention below – just simple P2P payment through their server and there is not much security as NFC to make sure the payment is made nearby. Also, when compare to the above services that using NFC, it will be a lot slower since they need to unlock the phone, turn on the camera and scan the code.
 
-# PayPal
+## PayPal
 Since my project is related to payment, it needs to have option for user to top up their account. Using PayPal maybe one of the options. We can have our own PayPal account for this application. When the user transfer money to our account, the system will automatically top up money to that user’s account. This may be a good alternative for credit card directly as we can just use the API PayPal provided (PayPal, 2018). Compare with credit card, the security of PayPal is better (Trautman, 2015) than the system developed myself. Also, PayPal is a huge world-wide brand, it is easier to get the confident from user to use our system.
