@@ -36,3 +36,7 @@ To ensure the data is not being modify by anyone, the system will sign the data 
 For login system, I used the Firebase Authentication. It provide web UI to manage user information. Also, the implementation is easy, it provide easy API to create login and signup. It also provide method to monitor user session so user do not need to login every time.
 
 ![](https://file.shunnokw.com/Picture4.png)
+
+## Database
+The database used in this project is the Firebase database. The data will be store in JSON format.
+Since it will be easy to implement in XCode and Swift. And it also provided web management. It will be a good choice for small scale, small amount of data application. The picture on the left is the real time database web monitor page and the follow tables are the schema of my database design. My database contain 2 table. One for record all transaction and one for record all user data.
