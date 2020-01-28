@@ -1,0 +1,6 @@
+This literature review will review literature related to peer-to-peer payment development that can help me finish my application. I reviewed serval current system and performed comparison with my system to show what is the different or improve on them. 
+
+# Apple Pay and Google Pay
+Apple Pay is a cashless payment method provided by Apple. It is available on Apple devices. We can make secure purchases in stores, apps or web by using the NFC chips embedded in our devices. Apple Pay let you skip the identification with entering pin. Instead, it uses the Touch/Face ID sensor to authorize. Basically, it uses the same technology of PayWave credit card. It will also provide another a transaction code to replace your credit card during transaction in order to protect your personal data. The advantages of Apple Pay are that it has high security since only Apple devices are allowed to use it. This prevent virus on the device to hack the information. Also, the speed will be faster as it is using NFC. However, it only supported by Apple’s own devices.
+
+Google Pay is the updated version of android pay. It is almost same as Apple Pay buy it has higher compatibility. It also provides NFC transfer API for app developer to use. The advantages of using Google Pay is that they support more devices and even on web.
