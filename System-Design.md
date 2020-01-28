@@ -44,3 +44,18 @@ Since it will be easy to implement in XCode and Swift. And it also provided web 
 ![](https://file.shunnokw.com/Picture5.png)
 ![](https://file.shunnokw.com/Picture6.png)
 ![](https://file.shunnokw.com/Picture7.png)
+
+## Server
+An Firebase server has been deployed. It is a services provided by Google. It provide real time database which is free if the amount of data is small enough. HTTPS connection using TLS certificate are implemented. We can make sure that all connection connected to the server are protected by TLS so that to increase the security of the system.
+Also, it is easy to manage as I do not host the server myself. Google will ensure security issues and make sure all iOS devices can use my services. It is also easy to use as it can direct import the library to your XCode project and use the API. 
+
+## iOS Application
+iOS is being chose as my initial implementation choices, below are the reasons:
+1. Experience on developing iOS
+1. Secured System 
+* All application on App store will be verified before publish.
+* OS not open sources, Apple will keep on update the security.
+1. Easy to test (limited type devices, easy to manage UI and UX)
+1. Biometric authentication API provided
+1. Platform with more developer, more API and library can found
+The user interface will design inside XCode storyboard. Also, all coding be will done on XCode.
