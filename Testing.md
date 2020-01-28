@@ -14,6 +14,19 @@ Every test succeed at the last test. Detail result are in the test case below.
 
 | **Project Name:** Peer-to-peer mobile payment system |
 | --- |
+| **Test Case ID:** 001 | **Test Designed date:** Feb-2019 |
+| **Test Priority (Low/Medium/High):** High |
+| **Module Name:** QR code | **Test Execution date:** Apr-2019 |
+| **Test Title:** QR code generation |
+| **Description:** Generated a usable QR code |
+| **Pre-condition:** already login to system |
+| **Step** | **Test Steps** | **Test Date** | **Expected**** Result **|** Actual ****Result** | **Status**** (Pass/Fail) **|** Notes** |
+| 1 | Click the request icon in main page | Apr-2019 | Page &quot;required money&quot; shown | Same as expected | Pass |   |
+| 2 | Fill in the required amount | Apr-2019 | System will save the data for further process | Same as expected | Pass |   |
+| 3 | Click &quot;Request&quot; button | Apr-2019 | QR code will be generate | Same as expected | Pass |   |
+
+| **Project Name:** Peer-to-peer mobile payment system |
+| --- |
 | **Test Case ID:** 002 | **Test Designed date:** Feb-2018 |
 | **Test Priority (Low/Medium/High):** High |
 | **Module Name:** QR code | **Test Execution date:** Apr-2019 |
@@ -25,43 +38,6 @@ Every test succeed at the last test. Detail result are in the test case below.
 | 2 | Scan the QR code generated | Apr-2019 | QR code detected with green frame | Same as expected | Pass |   |
 | 3 | Click pay to process the payment | Apr-2019 | Payment detail will be shown. | Same as expected | Pass |   |
 | 4 | Click pay again and enter passcode | Apr-2019 | Payment finished | Same as expected | Pass |   |
-
-| **Project Name:** Peer-to-peer mobile payment system |
-| --- |
-| **Test Case ID:** 001 | **Test Designed date:** Feb-2019 |
-| **Test Priority (Low/Medium/High):** High |
-| **Module Name:** QR code | **Test Execution date:** Apr-2019 |
-| **Test Title:** QR code generation |
-| **Description:** Generated a usable QR code |
-| **Pre-condition:** already login to system |
-| **Step** | **Test Steps** | **Test Date** | **Expected**** Result **|** Actual ****Result** | **Status**** (Pass/Fail) **|** Notes** |
-| 1 | Click the request icon in main page | Apr-2019 | Page &quot;required money&quot; shown | Same as expected | Pass |   |
-| 2 | Fill in the required amount | Apr-2019 | System will save the data for further process | Same as expected | Pass |   |
-| 3 | Click &quot;Request&quot; button | Apr-2019 | QR code will be generate | Same as expected | Pass |   |
-
- Test CaseDesign
-
-
-
-| **Project Name:** Peer-to-peer mobile payment system |
-| --- |
-| **Test Case ID:** 001 | **Test Designed date:** Feb-2019 |
-| **Test Priority (Low/Medium/High):** High |
-| **Module Name:** QR code | **Test Execution date:** Apr-2019 |
-| **Test Title:** QR code generation |
-| **Description:** Generated a usable QR code |
-| **Pre-condition:** already login to system |
-| **Step** | **Test Steps** | **Test Date** | **Expected**** Result **|** Actual ****Result** | **Status**** (Pass/Fail) **|** Notes** |
-| 1 | Click the request icon in main page | Apr-2019 | Page &quot;required money&quot; shown | Same as expected | Pass |   |
-| 2 | Fill in the required amount | Apr-2019 | System will save the data for further process | Same as expected | Pass |   |
-| 3 | Click &quot;Request&quot; button | Apr-2019 | QR code will be generate | Same as expected | Pass |   |
-
- Test CaseDesign
-
-
- Test CaseDesign
-
-
 
 | **Project Name:** Peer-to-peer mobile payment system |
 | --- |
