@@ -34,3 +34,5 @@ To ensure the data is not being modify by anyone, the system will sign the data 
 
 ## Firebase Authentication
 For login system, I used the Firebase Authentication. It provide web UI to manage user information. Also, the implementation is easy, it provide easy API to create login and signup. It also provide method to monitor user session so user do not need to login every time.
+
+![](https://file.shunnokw.com/Picture4.png)
