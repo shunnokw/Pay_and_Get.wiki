@@ -53,9 +53,12 @@ Also, it is easy to manage as I do not host the server myself. Google will ensur
 iOS is being chose as my initial implementation choices, below are the reasons:
 1. Experience on developing iOS
 1. Secured System 
-   * All application on App store will be verified before publish.
-   * OS not open sources, Apple will keep on update the security.
+  * All application on App store will be verified before publish.
+  * OS not open sources, Apple will keep on update the security.
 1. Easy to test (limited type devices, easy to manage UI and UX)
 1. Biometric authentication API provided
 1. Platform with more developer, more API and library can found
+
 The user interface will design inside XCode storyboard. Also, all coding be will done on XCode.
+
+Biometric authentication is used as an alternative of password. The API from Swift will be used to enable Touch ID or Face ID of iPhone or iPad. The API will return whether the identification succeed or not. If succeed, the user can process the payment. If not, user can either enter their password or cancel the transaction.
