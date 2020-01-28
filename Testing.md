@@ -88,6 +88,17 @@ Every test succeed at the last test. Detail result are in the test case below.
 | 4 | Click pay | Apr-2019 | A &quot;Location services required&quot; alert shown and stop the payment | Same as expected | Pass |   |
 
 
+| **Project Name:** Peer-to-peer mobile payment system |
+| --- |
+| **Test Case ID:** 005 | **Test Designed date:** Feb-2018 |
+| **Test Priority (Low/Medium/High):** High |
+| **Module Name:** QR Code | **Test Execution date:** Apr-2019 |
+| **Test Title:** Scan a QR code generated larger than 60 seconds ago |
+| **Description:** Payment should not be process if the QR code is generated a long time ago (60 sec) |
+| **Pre-condition:** Already login. Location services on. |
+| **Step** | **Test Steps** | **Test Date** | **Expected**** Result **|** Actual ****Result** | **Status**** (Pass/Fail) **|** Notes** |
+| 1 | Generate a QR code | Apr-2019 | A QR code is generated | Same as expected | Pass |   |
+| 2 | After 60 seconds, scan the QR code on another devices | Apr-2019 | Payment Fail.Time limit error. | Same as expected | Pass |   |
 
 | **Project Name:** Peer-to-peer mobile payment system |
 | --- |
@@ -101,18 +112,6 @@ Every test succeed at the last test. Detail result are in the test case below.
 | 1 | Enter account name | Apr-2019 | Account shown | Same as expected | Pass |   |
 | 2 | Enter password | Apr-2019 | Password shown | Same as expected | Pass |   |
 | 3 | Login | Apr-2019 | Login Success | Same as expected | Pass |   |
-
-| **Project Name:** Peer-to-peer mobile payment system |
-| --- |
-| **Test Case ID:** 005 | **Test Designed date:** Feb-2018 |
-| **Test Priority (Low/Medium/High):** High |
-| **Module Name:** QR Code | **Test Execution date:** Apr-2019 |
-| **Test Title:** Scan a QR code generated larger than 60 seconds ago |
-| **Description:** Payment should not be process if the QR code is generated a long time ago (60 sec) |
-| **Pre-condition:** Already login. Location services on. |
-| **Step** | **Test Steps** | **Test Date** | **Expected**** Result **|** Actual ****Result** | **Status**** (Pass/Fail) **|** Notes** |
-| 1 | Generate a QR code | Apr-2019 | A QR code is generated | Same as expected | Pass |   |
-| 2 | After 60 seconds, scan the QR code on another devices | Apr-2019 | Payment Fail.Time limit error. | Same as expected | Pass |   |
 
 
 | **Project Name:** Peer-to-peer mobile payment system |
