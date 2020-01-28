@@ -16,3 +16,5 @@ PayMe is the application that has already been existing in the market which has 
 
 ## Ofo
 Ofo is a sharing-bike company in Hong Kong. The application design by them can be used to unlock the bike automatically (Ofo Inc., 2017). And the application used location services provided by your phone to limit the range you can unlock the bike. This method can be used as a reference for my system. One of the problems of my project is to address how to limit all transactions in short range. The method Ofo uses can become my solution. Location service can be used to check the location of the shop and the customers. Only customers in the shop can process the transaction. This can ensure the security of my system, preventing hackers to process unauthorized transaction outside the shop.
+
+## Comparison
