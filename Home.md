@@ -1,6 +1,6 @@
 # Welcome to the Pay and Get wiki
 
-## Content
+## Table of Content
 
 ### Abstract
 
