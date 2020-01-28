@@ -115,6 +115,18 @@ Every test succeed at the last test. Detail result are in the test case below.
 | 2 | After 60 seconds, scan the QR code on another devices | Apr-2019 | Payment Fail.Time limit error. | Same as expected | Pass |   |
 
 
+| **Project Name:** Peer-to-peer mobile payment system |
+| --- |
+| **Test Case ID:** 007 | **Test Designed date:** Feb-2018 |
+| **Test Priority (Low/Medium/High):** |
+| **Module Name:** Register System | **Test Execution date:** Apr-2019 |
+| **Test Title:** Register an account |
+| **Description:** Register an account in the system/server |
+| **Pre-condition:** N/A |
+| **Step** | **Test Steps** | **Test Date** | **Expected**** Result **|** Actual ****Result** | **Status**** (Pass/Fail) **|** Notes** |
+| 1 | Click sign up on login page | Apr-2019 | Require user to fill in information | Same as expected | Pass |   |
+| 2 | Fill in required information | Apr-2019 | / | Same as expected | Pass |   |
+| 3 | Register | Apr-2019 | Registration success | Same as expected | Pass |   |
 
 | **Project Name:** Peer-to-peer mobile payment system |
 | --- |
@@ -128,16 +140,3 @@ Every test succeed at the last test. Detail result are in the test case below.
 | 1 | Scan QR code | Apr-2019 | Payment detail shown | Same as expected | Pass |   |
 | 2 | Confirm payment detail | Apr-2019 | Require password or biometric authentication | Same as expected | Pass |   |
 | 3 | Authorize through biometric method | Apr-2019 | Payment success | Same as expected | Pass |   |
-
-| **Project Name:** Peer-to-peer mobile payment system |
-| --- |
-| **Test Case ID:** 007 | **Test Designed date:** Feb-2018 |
-| **Test Priority (Low/Medium/High):** |
-| **Module Name:** Register System | **Test Execution date:** Apr-2019 |
-| **Test Title:** Register an account |
-| **Description:** Register an account in the system/server |
-| **Pre-condition:** N/A |
-| **Step** | **Test Steps** | **Test Date** | **Expected**** Result **|** Actual ****Result** | **Status**** (Pass/Fail) **|** Notes** |
-| 1 | Click sign up on login page | Apr-2019 | Require user to fill in information | Same as expected | Pass |   |
-| 2 | Fill in required information | Apr-2019 | / | Same as expected | Pass |   |
-| 3 | Register | Apr-2019 | Registration success | Same as expected | Pass |   |
