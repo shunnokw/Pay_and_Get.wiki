@@ -1,9 +1,9 @@
-![](https://file.shunnokw.com/Picture1.png)
+![](https://file.jw7.dev/Picture1.png)
 
 System name: Pay and Get
 
 ## Overall System Design
-![](https://file.shunnokw.com/Picture2.png)
+![](https://file.jw7.dev/Picture2.png)
 
 ## Functional components
 * Application user interface (XCode storyboard)
@@ -30,20 +30,20 @@ To limit the transaction in short range, the application used the location servi
 ## RSA Encryption
 To ensure the data is not being modify by anyone, the system will sign the data with the code generator private key. And along with the data, the QR code will contain data, a sign and a public key. If the QR code is modified and scanned by another device, the system will reject the transaction.
 
-![](https://file.shunnokw.com/Picture3.png)
+![](https://file.jw7.dev/Picture3.png)
 
 ## Firebase Authentication
 For login system, I used the Firebase Authentication. It provide web UI to manage user information. Also, the implementation is easy, it provide easy API to create login and signup. It also provide method to monitor user session so user do not need to login every time.
 
-![](https://file.shunnokw.com/Picture4.png)
+![](https://file.jw7.dev/Picture4.png)
 
 ## Database
 The database used in this project is the Firebase database. The data will be store in JSON format.
 Since it will be easy to implement in XCode and Swift. And it also provided web management. It will be a good choice for small scale, small amount of data application. The picture on the left is the real time database web monitor page and the follow tables are the schema of my database design. My database contain 2 table. One for record all transaction and one for record all user data.
 
-![](https://file.shunnokw.com/Picture5.png)
-![](https://file.shunnokw.com/Picture6.png)
-![](https://file.shunnokw.com/Picture7.png)
+![](https://file.jw7.dev/Picture5.png)
+![](https://file.jw7.dev/Picture6.png)
+![](https://file.jw7.dev/Picture7.png)
 
 ## Server
 An Firebase server has been deployed. It is a services provided by Google. It provide real time database which is free if the amount of data is small enough. HTTPS connection using TLS certificate are implemented. We can make sure that all connection connected to the server are protected by TLS so that to increase the security of the system.
@@ -64,6 +64,6 @@ The user interface will design inside XCode storyboard. Also, all coding be will
 Biometric authentication is used as an alternative of password. The API from Swift will be used to enable Touch ID or Face ID of iPhone or iPad. The API will return whether the identification succeed or not. If succeed, the user can process the payment. If not, user can either enter their password or cancel the transaction.
 
 ## Use Case Diagram
-![](https://file.shunnokw.com/Picture8.png)
+![](https://file.jw7.dev/Picture8.png)
 
 Above is the use case diagram of my project. We can see that what and how class “payer” can access and what “payee” can access.
